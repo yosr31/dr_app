@@ -1,0 +1,11 @@
+[theme]
+base = "dark"
+primaryColor = "#5B8CFF"
+font = "sans serif"
+
+[server]
+headless = true
+maxUploadSize = 25
+
+[browser]
+gatherUsageStats = false

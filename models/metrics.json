@@ -1,0 +1,197 @@
+{
+  "generated_at": "2026-12-12T16:39:26",
+  "random_state": 42,
+  "final_model": "Logistic Regression",
+  "dataset": {
+    "source_file": "diabetic_retinopathy.xlsx",
+    "raw_rows": 1151,
+    "rows": 1146,
+    "duplicates_removed": 5,
+    "n_features": 19,
+    "features": [
+      "quality",
+      "pre_screening",
+      "ma1",
+      "ma2",
+      "ma3",
+      "ma4",
+      "ma5",
+      "ma6",
+      "exudate1",
+      "exudate2",
+      "exudate3",
+      "exudate4",
+      "exudate5",
+      "exudate6",
+      "exudate7",
+      "exudate8",
+      "macula_opticdisc_distance",
+      "opticdisc_diameter",
+      "am_fm_classification"
+    ],
+    "class_counts": {
+      "0": 540,
+      "1": 606
+    }
+  },
+  "split": {
+    "train": 802,
+    "validation": 172,
+    "test": 172
+  },
+  "final_settings": {
+    "Logistic Regression": "C=100",
+    "KNN": "k=50",
+    "Decision Tree (ID3)": "max_depth=4"
+  },
+  "tuning": [
+    {
+      "Model": "Logistic Regression",
+      "Setting": "C=0.001",
+      "Train_Acc": 0.6085,
+      "Val_Acc": 0.6163,
+      "Gap": -0.0078,
+      "Diagnosis": "Underfit"
+    },
+    {
+      "Model": "Logistic Regression",
+      "Setting": "C=0.1",
+      "Train_Acc": 0.7045,
+      "Val_Acc": 0.7093,
+      "Gap": -0.0048,
+      "Diagnosis": "Good fit"
+    },
+    {
+      "Model": "Logistic Regression",
+      "Setting": "C=1",
+      "Train_Acc": 0.7357,
+      "Val_Acc": 0.7326,
+      "Gap": 0.0031,
+      "Diagnosis": "Good fit"
+    },
+    {
+      "Model": "Logistic Regression",
+      "Setting": "C=100",
+      "Train_Acc": 0.7594,
+      "Val_Acc": 0.7674,
+      "Gap": -0.0081,
+      "Diagnosis": "Good fit"
+    },
+    {
+      "Model": "KNN",
+      "Setting": "k=1",
+      "Train_Acc": 1.0,
+      "Val_Acc": 0.5581,
+      "Gap": 0.4419,
+      "Diagnosis": "Overfit"
+    },
+    {
+      "Model": "KNN",
+      "Setting": "k=5",
+      "Train_Acc": 0.7456,
+      "Val_Acc": 0.6221,
+      "Gap": 0.1235,
+      "Diagnosis": "Overfit"
+    },
+    {
+      "Model": "KNN",
+      "Setting": "k=15",
+      "Train_Acc": 0.6983,
+      "Val_Acc": 0.6395,
+      "Gap": 0.0587,
+      "Diagnosis": "Underfit"
+    },
+    {
+      "Model": "KNN",
+      "Setting": "k=50",
+      "Train_Acc": 0.6421,
+      "Val_Acc": 0.6512,
+      "Gap": -0.009,
+      "Diagnosis": "Underfit"
+    },
+    {
+      "Model": "Decision Tree (ID3)",
+      "Setting": "max_depth=2",
+      "Train_Acc": 0.6446,
+      "Val_Acc": 0.6163,
+      "Gap": 0.0284,
+      "Diagnosis": "Underfit"
+    },
+    {
+      "Model": "Decision Tree (ID3)",
+      "Setting": "max_depth=4",
+      "Train_Acc": 0.6958,
+      "Val_Acc": 0.6163,
+      "Gap": 0.0795,
+      "Diagnosis": "Underfit"
+    },
+    {
+      "Model": "Decision Tree (ID3)",
+      "Setting": "max_depth=8",
+      "Train_Acc": 0.8067,
+      "Val_Acc": 0.6047,
+      "Gap": 0.2021,
+      "Diagnosis": "Overfit"
+    },
+    {
+      "Model": "Decision Tree (ID3)",
+      "Setting": "max_depth=None",
+      "Train_Acc": 1.0,
+      "Val_Acc": 0.6337,
+      "Gap": 0.3663,
+      "Diagnosis": "Overfit"
+    }
+  ],
+  "comparison": {
+    "Logistic Regression": {
+      "Accuracy": 0.7383720930232558,
+      "Precision": 0.8709677419354839,
+      "Recall": 0.5934065934065934,
+      "F1": 0.7058823529411765
+    },
+    "KNN": {
+      "Accuracy": 0.6569767441860465,
+      "Precision": 0.8478260869565217,
+      "Recall": 0.42857142857142855,
+      "F1": 0.5693430656934306
+    },
+    "Decision Tree (ID3)": {
+      "Accuracy": 0.627906976744186,
+      "Precision": 0.6626506024096386,
+      "Recall": 0.6043956043956044,
+      "F1": 0.632183908045977
+    }
+  },
+  "confusion_matrices": {
+    "Logistic Regression": [
+      [
+        73,
+        8
+      ],
+      [
+        37,
+        54
+      ]
+    ],
+    "KNN": [
+      [
+        74,
+        7
+      ],
+      [
+        52,
+        39
+      ]
+    ],
+    "Decision Tree (ID3)": [
+      [
+        53,
+        28
+      ],
+      [
+        36,
+        55
+      ]
+    ]
+  }
+}
